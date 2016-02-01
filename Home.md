@@ -1,4 +1,4 @@
-Welcome to the Servo-con-modulo-Bluetooth wiki!
+![](http://picasion.com/pic81/ad76fedf17cdce7ea65ebd0110a22c2f.gif)Welcome to the Servo-con-modulo-Bluetooth wiki!
 # Terea 
 ## Hugo Manuel Gonzalez Lopez 
 ###servo motor y led controlados con modulo bluetooth y android  
